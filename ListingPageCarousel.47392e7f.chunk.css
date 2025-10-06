@@ -1,0 +1,123 @@
+.SearchResultsPanel_root__gQimk {
+    display: flex;
+    flex-direction: column
+}
+
+.SearchResultsPanel_listingCardsMapVariant__GtiGz {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -10px;
+    padding: 0 0 30px
+}
+
+.SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+    margin-bottom: 32px;
+    padding: 0 10px;
+    width: 100%
+}
+
+@media (min-width:550px) {
+    .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 50%
+    }
+}
+
+@media (min-width:768px) {
+    .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 100%
+    }
+}
+
+@media (min-width:1128px) {
+    .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 50%
+    }
+}
+
+@media (min-width:1600px) {
+    .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 33.33333%
+    }
+}
+
+.SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -10px;
+    padding: 0 0 30px
+}
+
+.SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+    padding: 0 10px;
+    width: 100%
+}
+
+@media (min-width:550px) {
+    .SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 50%
+    }
+}
+
+@media (min-width:768px) {
+    .SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 33.33333%
+    }
+}
+
+@media (min-width:1024px) {
+    .SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 25%
+    }
+}
+
+@media (min-width:1440px) {
+    .SearchResultsPanel_searchPageResultPanel__xMhVd .SearchResultsPanel_listingCardsMapVariant__GtiGz .SearchResultsPanel_listingCard__52V2B {
+        width: 20%
+    }
+}
+
+.SearchResultsPanel_listingCards__ch84E {
+    grid-gap: 24px;
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0 0 72px;
+    width: 100%
+}
+
+@media (min-width:550px) {
+    .SearchResultsPanel_listingCards__ch84E {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media (min-width:768px) {
+    .SearchResultsPanel_listingCards__ch84E {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 0 96px
+    }
+}
+
+@media (min-width:1024px) {
+    .SearchResultsPanel_listingCards__ch84E {
+        grid-template-columns: repeat(3, 1fr)
+    }
+}
+
+@media (min-width:1440px) {
+    .SearchResultsPanel_listingCards__ch84E {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(5, 1fr)
+    }
+}
+
+.SearchResultsPanel_listingCard__52V2B {
+    width: 100%
+}
+
+.SearchResultsPanel_pagination__kJnUC {
+    background-color: initial;
+    margin-top: auto
+}
+
+/*# sourceMappingURL=ListingPageCarousel.47392e7f.chunk.css.map*/
